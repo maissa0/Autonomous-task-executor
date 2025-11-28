@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+langgraph  # For agent workflows; alternatively, use langchain
+openai  # Or anthropic if using Claude
+pydantic
+requests
+python-dotenv
